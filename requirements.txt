@@ -1,0 +1,2 @@
+# Python >= 3.10 is required by the source syntax (PEP 604 unions).
+numpy>=1.24,<3.0
